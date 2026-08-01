@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Personal Portfolio
 
-## Getting Started
+Production-ready personal portfolio built with Next.js 16, TypeScript, Tailwind CSS v4, shadcn/ui, Framer Motion, React Hook Form, Zod, Supabase, Cloudinary, Resend, and Vercel.
 
-First, run the development server:
+## Features
+
+- Responsive single-page layout (Hero, About, Work, Skills, Resume, Certificates, Contact)
+- Dynamic Projects section with search, tech filters, and galleries
+- Contact form (React Hook Form + Zod) with Resend email delivery
+- AI assistant for resume, skills, and project questions
+- Analytics dashboard (`/admin/analytics`)
+- Admin uploads (`/admin`) with Cloudinary
+- SEO, a11y, loading/error states, ESLint/Prettier/Husky/Vitest
+
+## Getting started
 
 ```bash
+npm install
+cp .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Key environment variables
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `RESEND_API_KEY`, `RESEND_FROM_EMAIL`, `CONTACT_TO_EMAIL`
+- `OPENAI_API_KEY` (optional — assistant falls back to local knowledge)
+- `ADMIN_TOKEN` for uploads + analytics reads
+- Supabase / Cloudinary keys as needed
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Deploy to Vercel
 
-## Learn More
+```bash
+npx vercel --prod
+```
 
-To learn more about Next.js, take a look at the following resources:
+Or connect the GitHub repo in the Vercel dashboard and set the same env vars.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Scripts
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Command                | Description                       |
+| ---------------------- | --------------------------------- |
+| `npm run dev`          | Development server                |
+| `npm run build`        | Production build                  |
+| `npm run lint`         | ESLint                            |
+| `npm run typecheck`    | TypeScript                        |
+| `npm test`             | Vitest                            |
+| `npm run verify:media` | Media upload/download/a11y checks |
 
-## Deploy on Vercel
+## Admin
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `/admin` — resume + certificate uploads
+- `/admin/analytics` — traffic and engagement metrics
