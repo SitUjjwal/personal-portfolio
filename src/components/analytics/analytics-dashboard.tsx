@@ -31,7 +31,7 @@ export function AnalyticsDashboard() {
   return (
     <div className="mx-auto flex w-full max-w-5xl flex-col gap-8 px-4 py-12 sm:px-6">
       <header className="space-y-2">
-        <p className="text-sm font-medium tracking-[0.18em] text-teal-700 uppercase dark:text-teal-300">
+        <p className="text-sm font-medium tracking-[0.18em] text-cyan-700 uppercase dark:text-cyan-300">
           Analytics
         </p>
         <h1 className="font-heading text-3xl tracking-tight sm:text-4xl">

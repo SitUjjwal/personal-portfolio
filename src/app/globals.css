@@ -154,3 +154,7 @@
 @utility font-heading {
   font-family: var(--font-heading), ui-serif, Georgia, serif;
 }
+
+.marquee { animation: marquee 30s linear infinite; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee { animation: none; } }

@@ -8,13 +8,12 @@ import type {
 export const siteConfig = {
   name: "Ujjwal",
   fullName: "Ujjwal Sharan",
-  title: "Full Stack Engineer",
-  description:
-    "I design and build resilient web products — from polished interfaces to reliable APIs.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://ujjwal.dev",
+  title: "Full Stack Web Developer",
+  description: "Computer Science undergraduate with strong foundations in Data Structures, Algorithms, and full-stack web development.",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   locale: "en_US",
-  email: "hello@ujjwal.dev",
-  location: "Remote · Worldwide",
+  email: "ujjwalsharan82@gmail.com",
+  location: "India",
 } as const;
 
 export const navItems: NavItem[] = [
@@ -29,12 +28,12 @@ export const navItems: NavItem[] = [
 export const socialLinks: SocialLink[] = [
   {
     label: "GitHub",
-    href: "https://github.com",
+    href: "https://github.com/SitUjjwal",
     icon: "github",
   },
   {
     label: "LinkedIn",
-    href: "https://linkedin.com",
+    href: "https://www.linkedin.com/in/ujjwal-sharan-05a822302",
     icon: "linkedin",
   },
   {
@@ -45,54 +44,12 @@ export const socialLinks: SocialLink[] = [
 ];
 
 export const skillGroups: SkillGroup[] = [
-  {
-    category: "Frontend",
-    skills: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "Framer Motion",
-      "Accessibility",
-    ],
-  },
-  {
-    category: "Backend",
-    skills: [
-      "Node.js",
-      "PostgreSQL",
-      "REST & GraphQL",
-      "Redis",
-      "Auth & Security",
-      "API Design",
-    ],
-  },
-  {
-    category: "Tooling",
-    skills: [
-      "Git & CI/CD",
-      "Docker",
-      "Testing",
-      "Observability",
-      "Design Systems",
-      "Performance",
-    ],
-  },
+  { category: "Frontend", skills: ["React", "TypeScript"] },
+  { category: "Backend", skills: ["Node.js", "Python", "PostgreSQL", "MongoDB"] },
+  { category: "DevOps and data", skills: ["AWS", "Docker", "Git", "CI/CD", "Data Analysis", "Data Science"] },
 ];
 
 export const experience: Experience[] = [
-  {
-    role: "Senior Full Stack Engineer",
-    company: "Independent / Contract",
-    period: "2023 — Present",
-    description:
-      "Shipping product features end-to-end for startups — architecture, UI systems, APIs, and deployment.",
-  },
-  {
-    role: "Full Stack Engineer",
-    company: "Product Studio",
-    period: "2020 — 2023",
-    description:
-      "Built SaaS dashboards and customer-facing apps with a focus on reliability and maintainable code.",
-  },
+  { role: "Quality Inspector Dispatch", company: "ASK Automotive Limited", period: "Oct 2024 — Present", description: "Inspecting finished products against quality standards and drawings, preparing dispatch reports and reporting defects." },
+  { role: "Quality Inspector", company: "ASK Automotive Limited", period: "Jun 2020 — Dec 2022", description: "Quality inspection." },
 ];

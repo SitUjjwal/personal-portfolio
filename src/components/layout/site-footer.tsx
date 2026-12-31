@@ -23,7 +23,7 @@ export function SiteFooter() {
         <div>
           <p className="font-heading text-2xl tracking-tight">
             {content.name}
-            <span className="text-teal-700 dark:text-teal-300">.</span>
+            <span className="text-cyan-700 dark:text-cyan-300">.</span>
           </p>
           <p className="text-muted-foreground mt-3 max-w-sm text-sm text-pretty">
             {content.description}

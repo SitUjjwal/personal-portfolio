@@ -13,76 +13,98 @@ import type {
 
 const seedProjects: ProjectRecord[] = [
   {
-    id: "11111111-1111-4111-8111-111111111111",
-    title: "Northwind Commerce",
-    slug: "northwind-commerce",
-    description:
-      "A headless storefront with realtime inventory, edge caching, and a modular checkout flow.",
-    techStack: ["Next.js", "TypeScript", "Stripe", "PostgreSQL"],
-    githubUrl: "https://github.com/example/northwind-commerce",
-    liveUrl: "https://example.com/northwind",
-    images: [
-      "https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+    "id": "11111111-1111-4111-8111-111111111111",
+    "title": "Quick Quiz (MCQ Application)",
+    "slug": "quick-quiz-mcq-application",
+    "description": "Quick Quiz is a simple, fast, and interactive Multiple Choice Question (MCQ) web application designed to test knowledge in an engaging way. It is ideal for students, teachers, and self-learners who want quick assessments and instant feedback.",
+    "techStack": [
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "HTML"
     ],
-    featured: true,
-    sortOrder: 1,
-    createdAt: "2026-01-01T00:00:00.000Z",
-    updatedAt: "2026-01-01T00:00:00.000Z",
+    "images": [
+      "/projects/quick-quiz-mcq-application.png"
+    ],
+    "featured": true,
+    "sortOrder": 1,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z",
+    "liveUrl": "https://situjjwal.github.io/Quiz-Computer/"
   },
   {
-    id: "22222222-2222-4222-8222-222222222222",
-    title: "Pulse Analytics",
-    slug: "pulse-analytics",
-    description:
-      "Product analytics dashboard with streaming events, role-based access, and exportable reports.",
-    techStack: ["React", "Node.js", "ClickHouse", "Redis"],
-    githubUrl: "https://github.com/example/pulse-analytics",
-    liveUrl: "https://example.com/pulse",
-    images: [
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&fit=crop&w=1200&q=80",
+    "id": "22222222-2222-4222-8222-222222222222",
+    "title": "live class",
+    "slug": "live-class",
+    "description": "Live Class is an interactive real-time online learning platform that connects teachers and students through live video sessions. It allows learners to attend classes from anywhere and interact just like a physical classroom.",
+    "techStack": [
+      "React",
+      "WebSocket",
+      "MongoDB",
+      "Express"
     ],
-    featured: true,
-    sortOrder: 2,
-    createdAt: "2026-01-02T00:00:00.000Z",
-    updatedAt: "2026-01-02T00:00:00.000Z",
+    "images": [
+      "/projects/live-class.png"
+    ],
+    "featured": true,
+    "sortOrder": 2,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
   },
   {
-    id: "33333333-3333-4333-8333-333333333333",
-    title: "Harbor Docs",
-    slug: "harbor-docs",
-    description:
-      "Documentation platform with MDX, versioned content, and search that stays fast at scale.",
-    techStack: ["Next.js", "MDX", "Algolia", "Tailwind"],
-    githubUrl: "https://github.com/example/harbor-docs",
-    liveUrl: "https://example.com/harbor",
-    images: [
-      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+    "id": "33333333-3333-4333-8333-333333333333",
+    "title": "Finlogy Finance Tracker Web Application",
+    "slug": "finlogy-finance-tracker-web-application",
+    "description": "Finlogy is a smart and user-friendly Finance Tracker Web Application designed to help users manage their income, expenses, and savings efficiently. It provides a clear overview of financial activities, making money management simple and organized.",
+    "techStack": [
+      "React",
+      "Chart.js",
+      "API Integration"
     ],
-    featured: false,
-    sortOrder: 3,
-    createdAt: "2026-01-03T00:00:00.000Z",
-    updatedAt: "2026-01-03T00:00:00.000Z",
+    "images": [
+      "/projects/finlogy-finance-tracker-web-application.png"
+    ],
+    "featured": true,
+    "sortOrder": 3,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z",
+    "liveUrl": "https://finlogy-frontend-tf3a.onrender.com/login"
   },
   {
-    id: "44444444-4444-4444-8444-444444444444",
-    title: "Signal Desk",
-    slug: "signal-desk",
-    description:
-      "Incident response toolkit with automated playbooks, Slack alerts, and audit trails.",
-    techStack: ["Go", "React", "gRPC", "Kubernetes"],
-    githubUrl: "https://github.com/example/signal-desk",
-    liveUrl: "https://example.com/signal",
-    images: [
-      "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1200&q=80",
+    "id": "44444444-4444-4444-8444-444444444444",
+    "title": "To-Do List Web Application",
+    "slug": "to-do-list-web-application",
+    "description": "The To-Do List Web Application is a simple and efficient task management tool that helps users organize their daily work and improve productivity. Users can add, update, and delete tasks easily, making it perfect for personal and academic use.",
+    "techStack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
     ],
-    featured: false,
-    sortOrder: 4,
-    createdAt: "2026-01-04T00:00:00.000Z",
-    updatedAt: "2026-01-04T00:00:00.000Z",
+    "images": [
+      "/projects/to-do-list-web-application.png"
+    ],
+    "featured": false,
+    "sortOrder": 4,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z",
+    "liveUrl": "https://situjjwal.github.io/to-do-list123/"
   },
+  {
+    "id": "55555555-5555-4555-8555-555555555555",
+    "title": "HEX-Color-Generator-Applicaiton",
+    "slug": "hex-color-generator-applicaiton",
+    "description": "The HEX Color Generator Application is a simple and interactive web tool that generates random HEX color codes with a single click. It helps designers and developers quickly find and copy colors for websites, apps, and UI designs.",
+    "techStack": [
+      "JavaScript"
+    ],
+    "images": [
+      "/projects/hex-color-generator-applicaiton.png"
+    ],
+    "featured": false,
+    "sortOrder": 5,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  }
 ];
 
 function sortProjects(projects: ProjectRecord[]) {

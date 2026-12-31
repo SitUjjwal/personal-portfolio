@@ -107,7 +107,7 @@ export function AssistantWidget() {
                 key={`${message.role}-${index}`}
                 className={
                   message.role === "user"
-                    ? "ml-8 rounded-2xl bg-teal-700 px-3 py-2 text-sm text-white dark:bg-teal-400 dark:text-teal-950"
+                    ? "ml-8 rounded-2xl bg-cyan-700 px-3 py-2 text-sm text-white dark:bg-cyan-400 dark:text-cyan-950"
                     : "bg-muted text-foreground mr-8 rounded-2xl px-3 py-2 text-sm"
                 }
               >
@@ -169,7 +169,7 @@ export function AssistantWidget() {
       <Button
         type="button"
         size="lg"
-        className="rounded-full shadow-lg shadow-teal-700/20"
+        className="rounded-full shadow-lg shadow-cyan-700/20"
         aria-expanded={open}
         aria-controls={open ? titleId : undefined}
         onClick={() => setOpen((value) => !value)}

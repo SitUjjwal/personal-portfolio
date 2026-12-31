@@ -50,7 +50,7 @@ export function ProjectGallery({ title, images }: ProjectGalleryProps) {
                 className={cn(
                   "relative size-14 overflow-hidden rounded-md border transition",
                   index === activeIndex
-                    ? "border-teal-600 ring-2 ring-teal-600/30 dark:border-teal-300"
+                    ? "border-cyan-600 ring-2 ring-cyan-600/30 dark:border-cyan-300"
                     : "border-white/30 opacity-80 hover:opacity-100 dark:border-white/10",
                 )}
               >

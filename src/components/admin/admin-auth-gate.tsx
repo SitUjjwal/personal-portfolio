@@ -115,7 +115,7 @@ export function AdminAuthGate({
         aria-labelledby="admin-login-heading"
         className="border-border/70 bg-background/80 mx-auto w-full max-w-md rounded-2xl border p-6 shadow-sm sm:p-8"
       >
-        <div className="mb-5 flex size-11 items-center justify-center rounded-full bg-teal-700/10 text-teal-800 dark:text-teal-300">
+        <div className="mb-5 flex size-11 items-center justify-center rounded-full bg-cyan-700/10 text-cyan-800 dark:text-cyan-300">
           <Lock aria-hidden="true" className="size-5" />
         </div>
         <h1

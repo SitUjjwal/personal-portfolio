@@ -35,7 +35,7 @@ export function ResumeSection({ resume }: ResumeSectionProps) {
             <GlassCard className="space-y-5 p-4 sm:p-6">
               <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <div className="flex items-start gap-3">
-                  <span className="mt-0.5 rounded-lg bg-teal-700/10 p-2 text-teal-800 dark:bg-teal-300/10 dark:text-teal-200">
+                  <span className="mt-0.5 rounded-lg bg-cyan-700/10 p-2 text-cyan-800 dark:bg-cyan-300/10 dark:text-cyan-200">
                     <FileText className="size-5" aria-hidden="true" />
                   </span>
                   <div>

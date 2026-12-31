@@ -2,6 +2,7 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowDownRight } from "lucide-react";
+import Image from "next/image";
 
 import { ButtonLink } from "@/components/shared/button-link";
 import { Typewriter } from "@/components/shared/typewriter";
@@ -35,21 +36,28 @@ export function HeroSection({ content }: HeroSectionProps) {
         <div className="absolute inset-0 [background-image:linear-gradient(to_right,oklch(0.7_0.02_230/0.1)_1px,transparent_1px),linear-gradient(to_bottom,oklch(0.7_0.02_230/0.1)_1px,transparent_1px)] [background-size:48px_48px] opacity-[0.28] dark:opacity-[0.12]" />
         {!prefersReducedMotion ? (
           <>
-            <div className="animate-hero-drift absolute top-24 -left-24 size-72 rounded-full bg-teal-400/20 blur-3xl will-change-transform dark:bg-teal-400/12" />
+            <div className="animate-hero-drift absolute top-24 -left-24 size-72 rounded-full bg-cyan-400/20 blur-3xl will-change-transform dark:bg-cyan-400/12" />
             <div className="animate-hero-drift absolute right-0 bottom-10 size-80 rounded-full bg-sky-400/15 blur-3xl will-change-transform [animation-direction:reverse] [animation-duration:22s] dark:bg-cyan-400/8" />
           </>
         ) : null}
       </div>
 
-      <div className="mx-auto flex min-h-[calc(100svh-4rem)] w-full max-w-6xl flex-col justify-center px-4 py-20 sm:px-6 lg:px-8">
-        <p className="font-heading text-foreground text-5xl tracking-tight sm:text-6xl md:text-7xl lg:text-8xl">
+      <div className="relative mx-auto flex min-h-[calc(100svh-4rem)] w-full max-w-6xl flex-col justify-center px-4 py-20 sm:px-6 lg:px-8">
+        <Image
+          src="/projects/profile.jpg"
+          alt={content.fullName}
+          width={288}
+          height={288}
+          priority
+          className="mb-8 size-48 rounded-full object-cover ring-4 ring-violet-500/60 lg:absolute lg:right-8 lg:size-72"
+        />
+        <p className="font-heading w-fit bg-gradient-to-r from-violet-600 to-cyan-600 bg-clip-text text-6xl tracking-tight text-transparent sm:text-7xl lg:text-8xl dark:from-violet-400 dark:to-cyan-300">
           {content.name}
-          <span className="text-teal-700 dark:text-teal-300">.</span>
         </p>
 
         <motion.h1
           id="hero-heading"
-          className="mt-6 max-w-3xl text-2xl font-medium tracking-tight text-balance sm:text-3xl md:text-4xl"
+          className="mt-6 max-w-2xl text-2xl font-medium tracking-tight text-balance sm:text-3xl md:text-4xl"
           initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{
@@ -61,7 +69,7 @@ export function HeroSection({ content }: HeroSectionProps) {
           {content.title} crafting{" "}
           <Typewriter
             phrases={typedPhrases}
-            className="text-teal-700 dark:text-teal-300"
+            className="text-cyan-700 dark:text-cyan-300"
           />
         </motion.h1>
 
@@ -91,7 +99,7 @@ export function HeroSection({ content }: HeroSectionProps) {
           <ButtonLink
             href="#work"
             size="lg"
-            className="shadow-lg shadow-teal-700/15"
+            className="shadow-lg shadow-cyan-700/15"
           >
             View work
             <ArrowDownRight aria-hidden="true" data-icon="inline-end" />

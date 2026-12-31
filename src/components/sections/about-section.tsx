@@ -49,7 +49,7 @@ export function AboutSection({ content }: AboutSectionProps) {
                   <li key={`${item.company}-${item.role}`} className="relative">
                     <span
                       aria-hidden="true"
-                      className="absolute top-1.5 -left-[1.66rem] size-2.5 rounded-full bg-teal-600 dark:bg-teal-400"
+                      className="absolute top-1.5 -left-[1.66rem] size-2.5 rounded-full bg-cyan-600 dark:bg-cyan-400"
                     />
                     <p className="text-muted-foreground text-sm">
                       {item.period}
@@ -57,7 +57,7 @@ export function AboutSection({ content }: AboutSectionProps) {
                     <h3 className="text-foreground mt-1 font-medium">
                       {item.role}
                     </h3>
-                    <p className="text-sm text-teal-800 dark:text-teal-300">
+                    <p className="text-sm text-cyan-800 dark:text-cyan-300">
                       {item.company}
                     </p>
                     <p className="text-muted-foreground mt-2 text-sm leading-relaxed">

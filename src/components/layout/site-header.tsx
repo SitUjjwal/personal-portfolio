@@ -66,7 +66,7 @@ export function SiteHeader({ brandName }: SiteHeaderProps) {
           className="font-heading focus-visible:ring-ring text-xl tracking-tight transition-opacity hover:opacity-80 focus-visible:ring-2 focus-visible:outline-none"
         >
           {brandName}
-          <span className="text-teal-700 dark:text-teal-300">.</span>
+          <span className="text-cyan-700 dark:text-cyan-300">.</span>
         </Link>
 
         <nav aria-label="Primary" className="hidden items-center gap-1 md:flex">

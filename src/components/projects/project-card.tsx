@@ -23,7 +23,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
               {project.title}
             </h3>
             {project.featured ? (
-              <Badge className="bg-teal-700 text-white dark:bg-teal-400 dark:text-teal-950">
+              <Badge className="bg-cyan-700 text-white dark:bg-cyan-400 dark:text-cyan-950">
                 Featured
               </Badge>
             ) : null}

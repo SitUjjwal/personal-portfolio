@@ -8,7 +8,7 @@ export default function Loading() {
       aria-live="polite"
     >
       <Loader2
-        className="size-8 animate-spin text-teal-700 dark:text-teal-300"
+        className="size-8 animate-spin text-cyan-700 dark:text-cyan-300"
         aria-hidden="true"
       />
       <p className="text-muted-foreground text-sm">Loading portfolio…</p>

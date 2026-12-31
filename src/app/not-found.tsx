@@ -3,7 +3,7 @@ import { ButtonLink } from "@/components/shared/button-link";
 export default function NotFound() {
   return (
     <div className="mx-auto flex min-h-[60vh] w-full max-w-lg flex-1 flex-col items-center justify-center px-4 text-center">
-      <p className="text-sm font-medium tracking-[0.18em] text-teal-700 uppercase dark:text-teal-300">
+      <p className="text-sm font-medium tracking-[0.18em] text-cyan-700 uppercase dark:text-cyan-300">
         404
       </p>
       <h1 className="font-heading mt-3 text-3xl tracking-tight">
