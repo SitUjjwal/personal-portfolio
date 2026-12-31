@@ -56,9 +56,6 @@ export async function listProjects(
     try {
       return await listFromSupabase(query);
     } catch (error) {
-      if (process.env.NODE_ENV === "production") {
-        throw error;
-      }
       console.warn(
         "Supabase unavailable, falling back to in-memory projects:",
         error,
@@ -72,15 +69,22 @@ export async function listProjects(
 
 export async function getProjectById(id: string) {
   if (isSupabaseConfigured()) {
-    const supabase = createSupabaseAdminClient();
-    const { data, error } = await supabase
-      .from("projects")
-      .select("*")
-      .eq("id", id)
-      .maybeSingle();
+    try {
+      const supabase = createSupabaseAdminClient();
+      const { data, error } = await supabase
+        .from("projects")
+        .select("*")
+        .eq("id", id)
+        .maybeSingle();
 
-    if (error) throw new Error(error.message);
-    return data ? mapProjectRow(data) : null;
+      if (error) throw new Error(error.message);
+      return data ? mapProjectRow(data) : null;
+    } catch (error) {
+      console.warn(
+        "Supabase unavailable, falling back to in-memory project lookup:",
+        error,
+      );
+    }
   }
 
   return memoryProjectsRepository.getById(id);

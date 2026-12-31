@@ -156,13 +156,14 @@ export async function getActiveResume() {
       if (error) throw new Error(error.message);
       if (data) return mapResume(data);
     } catch (error) {
-      if (!shouldFallbackToMemory(error)) throw error;
-      console.warn("Resume table missing, trying storage:", error);
-      try {
-        const fromStorage = await getResumeFromStorage();
-        if (fromStorage) return fromStorage;
-      } catch (storageError) {
-        console.warn("Resume storage read failed:", storageError);
+      console.warn("Supabase resume read failed, trying storage/memory:", error);
+      if (shouldFallbackToMemory(error)) {
+        try {
+          const fromStorage = await getResumeFromStorage();
+          if (fromStorage) return fromStorage;
+        } catch (storageError) {
+          console.warn("Resume storage read failed:", storageError);
+        }
       }
     }
   }
@@ -183,8 +184,10 @@ export async function listCertificates() {
       if (error) throw new Error(error.message);
       return (data ?? []).map(mapCertificate);
     } catch (error) {
-      if (!shouldFallbackToMemory(error)) throw error;
-      console.warn("Certificates fallback to memory:", error);
+      console.warn(
+        "Supabase certificates read failed, falling back to memory:",
+        error,
+      );
     }
   }
 

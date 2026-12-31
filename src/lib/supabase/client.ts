@@ -12,7 +12,14 @@ export function getSupabaseEnv() {
 
 export function isSupabaseConfigured() {
   const { url, anonKey } = getSupabaseEnv();
-  return Boolean(url && anonKey);
+  if (!url || !anonKey) return false;
+
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === "http:" || parsed.protocol === "https:";
+  } catch {
+    return false;
+  }
 }
 
 export function createSupabaseAdminClient(): SupabaseClient<Database> {
